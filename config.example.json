@@ -1,0 +1,37 @@
+{
+  "seed_urls": [],
+  "article_ids": [
+    91948
+  ],
+  "article_ids_file": null,
+  "article_url_template": "https://xz.aliyun.com/news/{id}",
+  "discovery_entry_urls": [],
+  "url_file": null,
+  "allowed_domains": [
+    "xz.aliyun.com"
+  ],
+  "allowed_url_prefixes": [
+    "https://xz.aliyun.com/news/"
+  ],
+  "allowed_url_patterns": [
+    "^https://xz\\.aliyun\\.com/news/\\d+$"
+  ],
+  "storage_dir": "archives",
+  "log_file": "logs/crawler.log",
+  "max_depth": 1,
+  "max_pages": 20,
+  "concurrency": 2,
+  "per_domain_delay_seconds": 2.0,
+  "navigation_timeout_ms": 30000,
+  "network_idle_timeout_ms": 5000,
+  "post_navigation_wait_ms": 1500,
+  "retries": 3,
+  "retry_backoff_seconds": 2.0,
+  "discover_links": true,
+  "respect_robots_txt": true,
+  "headless": true,
+  "auto_scroll": true,
+  "wait_until": "domcontentloaded",
+  "user_agent": null,
+  "storage_state_path": null
+}
